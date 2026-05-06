@@ -1,0 +1,371 @@
+@import './base.css';
+
+/* main.css is for shared styles */
+/* if more than one page uses it, it probobly belongs here */
+
+/* app layout sectiom -------------- */
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* this makes the Vue app fill the browser window */
+
+
+
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #dccbb6;
+}
+
+/* this wraps the whole website */
+.main-content {
+  width: 100%;
+  padding-top: 100px;
+  min-height: calc(100vh - 100px);
+}
+
+/* this gives space for the fixed navbar */
+/* since the navbar is fixed, the page content needs pushed down */
+
+/* -----------------------------
+   shared page layout (across pages)
+----------------------------- */
+
+.page {
+  width: 100%;
+  min-height: calc(100vh - 100px);
+  background-color: #dccbb6;
+  padding: 38px 20px 56px;
+  box-sizing: border-box;
+}
+
+/* mtypcial outer page shell */
+
+.content-wrap {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* keeps the page content centered and stops everything from being too wide on big monitors */
+
+.title-box {
+  width: min(100%, 640px);
+  margin: 0 auto 32px;
+  background: #efefef;
+  border: 2px solid #7b6d5d;
+  padding: 20px;
+  text-align: center;
+}
+
+/* this is the boxed title style used on most pages */
+
+.title-box h2 {
+  margin: 0;
+  color: #444;
+  font-size: clamp(1.9rem, 2.8vw, 2.7rem);
+  font-style: italic;
+}
+
+/* shared page heading style */
+
+
+/* -----------------------------
+    buttonsthat are shared
+----------------------------- */
+
+.large-button {
+  background-color: #5a5a5a;
+  color: #fff;
+  border: 3px solid #f29a05;
+  border-radius: 26px;
+  padding: 16px 34px;
+  font-size: clamp(1.15rem, 2.1vw, 1.9rem);
+  font-family: Georgia, serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* the main big button. used for "get started" and next page buttons */
+
+.large-button:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+/* it feels clickablenow */
+
+.next-page-box {
+  display: flex;
+  justify-content: center;
+  margin: 38px 0 26px;
+}
+
+
+/* centers the button that moves users to the next page */
+
+
+
+/* -----------------------------
+   shared accordion styles
+----------------------------- */
+
+.accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* this holds all the dropdown boxes */
+
+
+.accordion-item {
+  width: 100%;
+}
+
+/* each accordion item will stretch full width */
+
+.accordion-header {
+  width: 100%;
+  background: #efefef;
+  border: 2px solid #7b6d5d;
+  border-radius: 16px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: clamp(1.25rem, 1.9vw, 1.85rem);
+  font-style: italic;
+  color: #444;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+/* this is the clickable part of that drops the accordion */
+
+
+
+.accordion-header:hover {
+  background: #e6e6e6;
+}
+
+/* small hover change so users know it opens */
+
+.accordion-symbol {
+  font-size: 1.4rem;
+  font-style: normal;
+  line-height: 1;
+}
+
+
+/* keeps the plus and minus signs lined up better */
+
+.accordion-content {
+  margin-top: 12px;
+  background: #f7f7f7;
+  border: 2px solid #7b6d5d;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* box that opens under the accordion header */
+
+
+/* -----------------------------
+   shared resource card styles
+----------------------------- */
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* desktop shows resource cards in 3 columns */
+
+.resource-card {
+  background: white;
+  border: 2px solid #cfcfcf;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+/* each book, video, or resource 
+sits inside one card */
+
+.resource-image-box {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 260px));
+  justify-content: center;
+  gap: 14px;
+  width: fit-content;
+  padding: 8px;
+  border: 8px solid black;
+  border-radius: 12px;
+}
+
+/* this is hte coed i am using ot make sure images stay horizontal  */
+
+
+/* this is only for images inside resource cards */
+
+
+
+
+
+.resource-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* keeps resource images from stretching weird */
+
+
+.resource-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #444;
+  line-height: 1.4;
+}
+
+/* title inside the resource card */
+
+
+
+.resource-description {
+  margin: 0;
+  line-height: 1.5;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/*  paragraph text */
+
+.resource-link {
+  color: #0077aa;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* makes resource links obvious */
+
+.add-cart-button {
+  background: #f39a06;
+  color: #1f1f1f;
+  border: 2px solid #444;
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.2s ease;
+  margin-top: auto;
+}
+
+/* shared add to cart button */
+/* renamed from cart-button so it does not mess with the navbar cart */
+
+.add-cart-button:hover {
+  background: #e28d00;
+  transform: translateY(-2px);
+}
+
+/* little hover effect */
+
+
+/* -----------------------------
+   shared bottom image row
+----------------------------- */
+
+.bottom-images {
+  width: 100%;
+  padding: 10px 20px 70px;
+  display: flex;
+  justify-content: center;
+}
+
+/* this centers the row of three pictures */
+
+.bottom-image-box {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* this is only for the bottom row images */
+
+
+
+.bottom-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid #bdbdbd;
+  border-radius: 10px;
+  transition: transform .4s;
+}
+
+/* object-fit cover keeps images from stretching weird */
+
+.bottom-image-box:hover img {
+  transform: scale(1.05);
+}
+
+/* tiny zoom effect on hover */
+
+/* -----------------------------
+   responsive tings 
+--------------------------- */
+
+@media (max-width: 900px) {
+  .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .image-row {
+    grid-template-columns: 1fr;
+    width: min(100%, 320px);
+  }
+}
+
+/* tablets get 2 resource columns and stacked bottom images */
+
+@media (max-width: 700px) {
+  .page {
+    padding: 30px 14px 50px;
+  }
+
+  .accordion-header {
+    padding: 16px 18px;
+  }
+
+  .accordion-content {
+    padding: 16px;
+  }
+
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* phones get one column so nothing gets squished */
