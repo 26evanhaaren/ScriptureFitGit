@@ -15,6 +15,6 @@ CSC498 Senior Seminar, Spring 2026
 4. Install dependencies:
 
 ```bash
-i use cd scripturefit (you just need to navigate to where you have it saved before installing)
-npm install
-then npm run dev
+i use "cd scripturefit" (you just need to navigate to where you have it saved before installing)
+"npm install"
+then "npm run dev"
